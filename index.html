@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="it">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Niche">
+<title>Niche Milano · Boutique donna in via Melchiorre Gioia 131</title>
+<meta name="description" content="Boutique donna a Milano, zona Martesana, dedicata ai brand indipendenti, artigianali e di nicchia. Via Melchiorre Gioia 131.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=EB+Garamond:wght@400;500&family=Jost:wght@300;400&display=swap">
+<style>
+:root{--carta:#f6f2ec;--inchiostro:#1c1a17;--fumo:#5f5a53;--riga:rgb(28 26 23 / .55);--col:min(1180px, 100% - 2*var(--m));--m:clamp(22px,6vw,72px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font-family:"EB Garamond",Georgia,serif;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.col{width:var(--col);margin-inline:auto}
+.lab,.nav a,.cta{font-family:Jost,system-ui,sans-serif;font-weight:400;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+
+/* barra in alto fissa, come nella versione precedente */
+body{padding-top:calc(54px + env(safe-area-inset-top,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:31;background:rgb(246 242 236 / .92)}
+.barra{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:30;background:rgb(246 242 236 / .82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.barra .col{display:flex;justify-content:space-between;align-items:center;height:54px}
+.barra nav{display:flex;gap:28px}
+.barra nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.marchio-img{height:20px;width:auto}
+#boutique,#dove,#selezione{scroll-margin-top:70px}
+
+/* fascia della Martesana */
+.fascia{aspect-ratio:2.37/1;max-height:62vh;width:100%;overflow:hidden;background:#d9cdb9}
+.fascia img{object-position:50% 55%}
+
+/* indirizzo + boutique | ritratto */
+.corpo{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(36px,6vw,90px);padding-block:clamp(36px,4.2vw,56px) clamp(48px,6vw,80px);align-items:start}
+.via{font-size:clamp(22px,2.1vw,27px);line-height:1.3;margin:0 0 18px;font-weight:400}
+.orari{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:18px;row-gap:2px;font-size:clamp(17px,1.6vw,20px);margin:0 0 30px}
+.orari dd{margin:0}
+.cta-riga{display:flex;flex-wrap:wrap;gap:16px clamp(36px,6vw,76px)}
+.cta{display:inline-flex;align-items:center;gap:14px;padding:0 0 10px;border-bottom:1px solid var(--riga);font-size:12px;transition:gap .2s}
+.cta svg{width:12px;height:12px}
+.cta:hover{gap:20px}
+.cta-sotto{margin-top:22px}
+.boutique{margin-top:clamp(56px,7vw,84px)}
+.boutique .lab{margin:0 0 14px}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(40px,4.6vw,60px);line-height:1.08;letter-spacing:-.012em;margin:0 0 26px}
+h1 em{font-style:italic}
+.testo{max-width:31em;margin:0;font-size:clamp(17px,1.55vw,19px);color:#2b2824}
+.ritratto{aspect-ratio:.77;overflow:hidden;margin:0;position:relative;background:#e9e2d8}
+.ritratto video{display:block;width:100%;height:100%;object-fit:cover}
+.ig-pill{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:.5em;white-space:nowrap;padding:.6em 1.1em;border-radius:999px;
+  background:rgb(255 255 255 / .86);color:#1d1b1a;font-family:Jost,system-ui,sans-serif;font-weight:400;font-size:14px;letter-spacing:.04em;box-shadow:0 2px 8px rgb(0 0 0 / .18);
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:background .2s}
+.ig-pill svg{width:1.3em;height:1.3em}
+.ritratto-link{display:block;width:100%;height:100%;cursor:pointer}
+.ritratto-link:hover .ig-pill{background:#fff}
+.fisso{display:none}
+html{scroll-behavior:smooth}
+
+/* Erica */
+.erica{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,90px);align-items:center;padding-bottom:clamp(64px,8vw,110px)}
+.erica figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:#e9e2d8}
+.erica figure img{display:block;width:100%;height:100%;object-fit:cover}
+.erica .lab{margin:0 0 14px}
+.erica h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(38px,4.2vw,56px);line-height:1.08;margin:0 0 22px}
+.erica h2 em{font-style:italic}
+.erica .testo + .testo{margin-top:14px}
+.firma{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;margin:22px 0 0}
+
+.sc{}
+.testo + .testo{margin-top:14px}
+.boutique .chiusa{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(23px,2vw,27px);margin-top:20px}
+
+/* la nostra selezione */
+.selezione{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(36px,6vw,90px);align-items:start;border-top:1px solid rgb(28 26 23 / .16);padding-block:clamp(56px,7vw,96px)}
+.selezione .lab{margin:0 0 14px}
+.selezione h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(34px,3.6vw,50px);line-height:1.1;margin:0}
+.selezione h2 em{font-style:italic}
+.spedizione{margin-top:34px;padding:28px 30px 30px;background:#efe8dd}
+.lontane{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,1.9vw,25px);line-height:1.25;margin:16px 0 22px}
+
+/* manifesto: biglietto chiaro su fondo scuro, le parole si compongono da sole quando il biglietto entra nello schermo */
+.manifesto{background:#1b1917;color:#f6f2ec;padding-block:clamp(80px,10vw,140px)}
+.mf-ferma{display:grid;place-items:center;padding-inline:var(--m)}
+.biglietto{position:relative;width:min(640px,100%);padding:clamp(46px,6vw,74px) clamp(30px,6vw,78px) clamp(40px,5vw,60px);color:#26221e;border-radius:3px;
+  background:#f7f2e9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .25  0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .25  0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(160deg,#fbf8f2 0%,#f4eee3 55%,#ece4d6 100%);
+  box-shadow:inset 0 1px 0 rgb(255 255 255 / .9),inset 0 -2px 3px rgb(120 100 80 / .14),0 1px 1px rgb(0 0 0 / .35),0 10px 22px rgb(0 0 0 / .32),0 34px 70px rgb(0 0 0 / .42)}
+.biglietto::before{content:"";position:absolute;inset:14px;border:1px solid rgb(92 42 51 / .5);box-shadow:inset 0 0 0 3px #f6f0e6,inset 0 0 0 4px rgb(92 42 51 / .28);pointer-events:none;border-radius:1px}
+.mf-testa{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:0 0 clamp(26px,3vw,38px)}
+.mf-lab{color:#7a6c62;margin:0}
+.mf-testo{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(20px,1.9vw,25px);line-height:1.38;text-align:center;text-shadow:0 1px 0 rgb(255 255 255 / .7)}
+.strofa{margin:0}
+.strofa + .strofa,.mf-col + .mf-col{margin-top:1.05em}
+.strofa:first-child .w:first-child{font-style:italic}
+.mf-piede{display:flex;justify-content:flex-end;margin-top:clamp(24px,3.4vw,40px)}
+.mf-logo{width:80px;height:auto;aspect-ratio:1206/335;margin:0;opacity:.82}
+/* solo colore e ombra del testo: niente filtri né spostamenti, così il biglietto non viene ridisegnato e non cambia misura */
+.js .mf-testo .w{color:rgb(38 34 30 / 0);text-shadow:0 0 .28em rgb(38 34 30 / .22);transition:color .6s ease,text-shadow .6s ease}
+.js .mf-testo .w.su{color:#26221e;text-shadow:0 1px 0 rgb(255 255 255 / .7)}
+/* su schermi grandi il biglietto è orizzontale, con il testo su due colonne */
+@media (min-width:900px) and (min-height:640px){
+  .biglietto{width:min(900px,100%)}
+  .mf-testo{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(40px,5vw,72px);position:relative}
+  .mf-testo::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid rgb(92 42 51 / .28)}
+  .mf-col + .mf-col{margin-top:0}
+  .mf-testo{font-size:clamp(16px,min(1.55vw,2.35vh),23px);line-height:1.34}
+  .biglietto{padding:clamp(34px,5vh,64px) clamp(40px,6vw,86px) clamp(30px,4.4vh,54px)}
+  .mf-testa{margin-bottom:clamp(18px,3vh,34px)}
+}
+@media (prefers-reduced-motion:reduce){ .js .mf-testo .w{color:#26221e;text-shadow:none;transition:none} }
+
+/* scelta mappe */
+.scelta{position:fixed;inset:0;z-index:60;display:grid;place-items:end center;background:rgb(28 26 23 / .38);padding:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+.scelta[hidden]{display:none!important}
+.scelta .box{width:min(100%,420px);background:var(--carta);border-radius:14px;padding:22px;box-shadow:0 20px 50px rgb(0 0 0 / .3)}
+.scelta p{margin:0 0 12px;font-family:"Cormorant Garamond",serif;font-size:22px}
+.scelta a,.scelta .chiudi{display:block;width:100%;text-align:center;padding:14px;border-radius:999px;margin-top:8px;font-family:Jost,system-ui,sans-serif;font-size:14px;letter-spacing:.04em;box-sizing:border-box}
+.scelta a{background:var(--inchiostro);color:var(--carta)}
+.scelta a:hover{background:#5c2a33}
+.scelta .chiudi{background:none;border:1px solid var(--riga);color:var(--inchiostro);cursor:pointer}
+@media (min-width:761px){ .scelta{place-items:center} }
+
+
+/* instagram */
+.ig{display:grid;grid-template-columns:.62fr 1.38fr;gap:clamp(28px,4vw,56px);align-items:center;padding-top:clamp(72px,9vw,130px);padding-bottom:clamp(56px,7vw,90px)}
+.ig .lab{margin:0 0 22px}
+.ig .cta{font-family:"EB Garamond",serif;font-size:clamp(22px,2vw,26px);letter-spacing:0;text-transform:none;gap:18px}
+.ig .cta svg{width:14px;height:14px}
+.quadri{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.2vw,16px)}
+.quadri a{aspect-ratio:1;overflow:hidden;display:block}
+.quadri img{transition:transform .6s ease}
+.quadri a:hover img{transform:scale(1.04)}
+
+/* piè di pagina nero della versione precedente (v8) */
+/* il sito scorre sopra al piè di pagina, che resta fermo sotto e si scopre alla fine */
+.sopra{position:relative;z-index:1;background:var(--carta)}
+.dove{position:sticky;bottom:0;z-index:0}
+/* comparsa delle immagini: si apre dal basso e l'immagine si assesta */
+.js .rivela{clip-path:inset(100% 0 0 0);transition:clip-path 1.3s cubic-bezier(.22,.7,.18,1)}
+.js .rivela img,.js .rivela video{transform:scale(1.08);transition:transform 1.8s cubic-bezier(.22,.7,.18,1)}
+.js .rivela.vista{clip-path:inset(0 0 0 0)}
+.js .rivela.vista img,.js .rivela.vista video{transform:none}
+.js .quadri .rivela.vista:hover img{transform:scale(1.04);transition-duration:.6s}
+@media (prefers-reduced-motion:reduce){ .js .rivela{clip-path:none;transition:none} .js .rivela img,.js .rivela video{transform:none;transition:none} }
+.dove{background:#121111;color:#fff;padding-block:clamp(80px,9vw,130px) clamp(36px,4vw,56px)}
+.dove .lab{color:#A0978F}
+.testa-dove{margin:22px 0 clamp(44px,5vw,72px)}
+.via-grande{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(48px,8.4vw,128px);line-height:.92;letter-spacing:-.02em;margin:0}
+.via-grande em{font-style:italic}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;border-top:1px solid #3A3634;padding-top:26px}
+.info p{margin:12px 0 0}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:12px 0 0;font-variant-numeric:tabular-nums}
+.info dt{color:#A0978F}
+.info dd{margin:0}
+.link{display:inline-block;margin-top:14px;margin-right:18px;border-bottom:1px solid currentColor;padding-bottom:2px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px}
+.link .fr{width:10px;height:10px;margin-left:6px}
+.link:hover{color:#D3B3B9}
+.num{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.num .tel{font:inherit;letter-spacing:.02em;text-transform:none;display:inline-block;padding:.45em 1.15em;border:1px solid rgb(255 255 255 / .55);border-radius:999px;transition:background .2s,color .2s,border-color .2s}
+.num .tel:hover{background:#fff;color:#121111;border-color:#fff}
+.piede{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:clamp(70px,8vw,110px);color:#A0978F}
+
+@media (max-width:374px){ .barra nav .y{display:none} }
+@media (max-width:760px){
+  body{font-size:17px}
+  .barra nav{gap:14px} .barra nav .x{display:none} .barra nav a{white-space:nowrap;letter-spacing:.14em;font-size:11px}
+  .fascia{aspect-ratio:4/3;max-height:none}
+  .fascia img{object-position:42% 55%}
+  .corpo{grid-template-columns:1fr;gap:44px}
+  .ritratto{order:2;aspect-ratio:4/5}
+  .boutique{margin-top:48px}
+  .ig{grid-template-columns:1fr;gap:26px}
+  .erica{grid-template-columns:1fr;gap:28px}
+  .selezione{grid-template-columns:1fr;gap:26px}
+  .spedizione{padding:22px 20px 24px;margin-top:26px}
+  .biglietto::before{inset:9px}
+  .quadri{gap:8px}
+  .fisso{display:block;position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;background:var(--inchiostro);color:var(--carta);
+    border-radius:999px;padding:14px 28px;font-family:"Cormorant Garamond",serif;font-size:20px;font-style:italic;box-shadow:0 10px 30px rgb(0 0 0 / .28);white-space:nowrap;transition:opacity .3s}
+  .fisso.via-da-qui{opacity:0;pointer-events:none}
+  .info{grid-template-columns:minmax(0,1fr);gap:28px}
+  .dove{padding-bottom:64px}
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <div class="col lab">
+    <a href="#"><img class="marchio-img" src="img/logo.png" alt="niche."></a>
+    <nav>
+      <a class="x" href="#boutique">La boutique</a>
+      <a href="#manifesto">Manifesto</a>
+      <a class="apri-mappe" href="https://www.google.com/maps/dir/?api=1&destination=Via+Melchiorre+Gioia+131+20125+Milano" target="_blank" rel="noopener">Dove siamo</a>
+      <a class="y" href="https://www.instagram.com/niche_milano/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </div>
+</header>
+
+<div class="sopra">
+<div class="fascia rivela"><img src="img/n_martesana.webp" alt="Il Naviglio Martesana in autunno, a due passi dalla boutique" fetchpriority="high"></div>
+
+<main class="col corpo">
+  <div>
+    <section id="info" aria-label="Indirizzo e orari">
+      <p class="via">Via Melchiorre Gioia 131, 20125 Milano</p>
+      <dl class="orari">
+        <dt>Martedì–Venerdì</dt><dd>9:30–13:00 · 16:00–19:30</dd>
+        <dt>Sabato</dt><dd>10:00–13:00 · 16:00–19:30</dd>
+      </dl>
+      <div class="cta-riga">
+        <a class="cta apri-mappe" href="https://www.google.com/maps/dir/?api=1&destination=Via+Melchiorre+Gioia+131+20125+Milano" target="_blank" rel="noopener">Come arrivare <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a>
+        <a class="cta" href="https://wa.me/393758214679" target="_blank" rel="noopener">WhatsApp <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a>
+      </div>
+      <div class="cta-riga cta-sotto">
+        <a class="cta" href="tel:+393758214679" aria-label="Chiama il 375 821 4679">Chiamami <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a>
+      </div>
+    </section>
+    <section class="boutique" id="boutique">
+      <p class="lab">La boutique</p>
+      <h1>Una piccola boutique, tante storie <em>da indossare.</em></h1>
+      <p class="testo">Nel cuore di Milano nasce <span class="sc">Niche</span>, una boutique dedicata ai brand indipendenti, artigianali e di nicchia.</p>
+      <p class="testo">Un piccolo spazio in cui ogni cosa è scelta con cura, dove qualità, autenticità e bellezza dei dettagli si incontrano.</p>
+      <p class="testo"><span class="sc">Niche</span> è una piccola nicchia, proprio come suggerisce il suo nome. Un luogo in cui lasciarsi ispirare, scoprire qualcosa di speciale e trovare quel look che avevi immaginato, o che ancora non sapevi di cercare.</p>
+      <p class="testo chiusa">Un posto in cui sentirsi a casa.</p>
+    </section>
+  </div>
+  <figure class="ritratto rivela"><a class="ritratto-link" href="https://www.instagram.com/niche_milano/" target="_blank" rel="noopener" aria-label="Instagram @niche_milano"><video src="img/video_v10.mp4" poster="img/video_v10.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video: Erica prova i capi della boutique uno dopo l’altro"></video>
+    <span class="ig-pill" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg><span>@niche_milano</span></span></a></figure>
+</main>
+
+<section class="col selezione" id="selezione" aria-labelledby="selezione-t">
+  <div>
+    <p class="lab">La nostra selezione</p>
+    <h2 id="selezione-t">Non cerchiamo semplicemente cose belle, ma cose che abbiano qualcosa <em>da raccontare.</em></h2>
+  </div>
+  <div>
+    <p class="testo">Selezioniamo con cura brand indipendenti, artigianali e di nicchia, accomunati dall’amore per la qualità, la ricerca e l’attenzione ai dettagli.</p>
+    <p class="testo">Capi, accessori e piccoli tesori scelti uno ad uno, lontano dalla quantità e vicini all’autenticità. Perché crediamo che ogni cosa abbia una storia e che ogni dettaglio possa fare la differenza.</p>
+    <div class="spedizione">
+      <p class="testo"><span class="sc">Niche</span> non ha uno shop online, ma se hai visto qualcosa che ti ha fatto innamorare, puoi scriverci! Saremo felici di verificare la disponibilità del capo e, se ancora presente in boutique, di spedirlo direttamente a casa tua.</p>
+      <p class="lontane">Anche se lontane, ci piace pensare di poterti raggiungere.</p>
+      <a class="cta" href="https://wa.me/393758214679" target="_blank" rel="noopener">Scrivici su WhatsApp <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="col erica" aria-labelledby="erica-t">
+  <figure class="rivela"><img src="img/n_erica.webp" alt="Erica in boutique, con una giacca spigata e jeans bianchi" loading="lazy"></figure>
+  <div>
+    <p class="lab">Chi trovi in boutique</p>
+    <h2 id="erica-t">Piacere, sono <em>Erica.</em></h2>
+    <p class="testo">Amo le cose fatte con sentimento, i dettagli che fanno la differenza e tutto ciò che porta con sé una storia.</p>
+    <p class="testo">Ho immaginato <span class="sc">Niche</span> come un piccolo spazio da condividere, in cui accogliervi con semplicità e farvi sentire a vostro agio.</p>
+    <p class="testo">Sono qui per accompagnarvi nella scelta, ascoltare i vostri desideri e aiutarvi a trovare ciò che vi rappresenta davvero.</p>
+    <p class="testo">Perché vestirsi è anche un modo di raccontarsi, di esprimere chi siamo e come ci sentiamo.</p>
+    <p class="testo">E mi piace pensare che, ogni volta che entrerete da <span class="sc">Niche</span>, possiate trovare qualcosa di bello da portare con voi.</p>
+    <p class="firma">Non soltanto da indossare.</p>
+  </div>
+</section>
+
+<section class="manifesto" id="manifesto" aria-labelledby="manifesto-t">
+  <div class="mf-pista">
+    <div class="mf-ferma">
+      <article class="biglietto">
+        <div class="mf-testa"><p class="lab mf-lab" id="manifesto-t">Manifesto</p></div>
+        <div class="mf-testo"><div class="mf-col"><p class="strofa"><span class="w">“Nish”</span> <span class="w">alla</span> <span class="w">pronuncia,</span><br><span class="w">è</span> <span class="w">una</span> <span class="w">realtà</span> <span class="w">di</span> <span class="w">nicchia,</span><br><span class="w">un</span> <span class="w">piccolo</span> <span class="w">salottino</span><br><span class="w">che</span> <span class="w">sa</span> <span class="w">di</span> <span class="w">cuore</span> <span class="w">e</span> <span class="w">di</span> <span class="w">casa.</span></p>
+<p class="strofa"><span class="w">Come</span> <span class="w">le</span> <span class="w">cose</span> <span class="w">di</span> <span class="w">una</span> <span class="w">volta,</span><br><span class="w">la</span> <span class="w">carezza</span> <span class="w">dolce</span> <span class="w">della</span> <span class="w">nonna,</span><br><span class="w">un</span> <span class="w">tè</span> <span class="w">caldo,</span> <span class="w">il</span> <span class="w">vivere</span> <span class="w">lento,</span><br><span class="w">un</span> <span class="w">saluto</span> <span class="w">sentito,</span><br><span class="w">una</span> <span class="w">chiacchierata.</span></p>
+<p class="strofa"><span class="w">È</span> <span class="w">una</span> <span class="w">tana</span> <span class="w">in</span> <span class="w">cui</span> <span class="w">ritrovarsi,</span><br><span class="w">un</span> <span class="w">ritrovo</span> <span class="w">in</span> <span class="w">cui</span> <span class="w">aprirsi,</span><br><span class="w">per</span> <span class="w">riempirsi</span> <span class="w">del</span> <span class="w">buono</span> <span class="w">e</span> <span class="w">del</span> <span class="w">bello,</span><br><span class="w">di</span> <span class="w">gentili</span> <span class="w">sorrisi</span> <span class="w">capitati</span> <span class="w">per</span> <span class="w">caso</span><br><span class="w">o</span> <span class="w">di</span> <span class="w">nuovo</span> <span class="w">di</span> <span class="w">passaggio.</span></p></div><div class="mf-col"><p class="strofa"><span class="w">Accogliente,</span><br><span class="w">come</span> <span class="w">ciò</span> <span class="w">che</span> <span class="w">si</span> <span class="w">conosce,</span><br><span class="w">come</span> <span class="w">il</span> <span class="w">quartiere</span> <span class="w">che</span> <span class="w">si</span> <span class="w">sceglie.</span><br><span class="w">Un</span> <span class="w">luogo</span> <span class="w">in</span> <span class="w">cui</span> <span class="w">ci</span> <span class="w">si</span> <span class="w">sente</span><br><span class="w">a</span> <span class="w">proprio</span> <span class="w">agio…</span></p>
+<p class="strofa"><span class="w">Come</span> <span class="w">quell’attimo</span> <span class="w">inaspettato</span><br><span class="w">in</span> <span class="w">cui</span> <span class="w">ci</span> <span class="w">si</span> <span class="w">riconosce</span><br><span class="w">in</span> <span class="w">mezzo</span> <span class="w">alla</span> <span class="w">gente.</span><br><span class="w">Storie</span> <span class="w">quotidiane</span> <span class="w">di</span> <span class="w">persone,</span><br><span class="w">che</span> <span class="w">condividono</span> <span class="w">un</span> <span class="w">pezzetto.</span></p>
+<p class="strofa"><span class="w">E</span> <span class="w">che</span> <span class="w">poi</span> <span class="w">ritornano,</span><br><span class="w">da</span> <span class="w">amiche,</span> <span class="w">per</span> <span class="w">parlare</span> <span class="w">ancora</span><br><span class="w">della</span> <span class="w">vita,</span> <span class="w">del</span> <span class="w">tempo,</span><br><span class="w">dell’amore,</span> <span class="w">del</span> <span class="w">mare,</span><br><span class="w">del</span> <span class="w">tè,</span> <span class="w">di</span> <span class="w">sé.</span></p></div></div>
+        <div class="mf-piede"><img class="mf-logo" src="img/logo.png" alt="niche." width="80" height="22"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="col ig" aria-label="Instagram">
+  <div>
+    <p class="lab">Follow our world</p>
+    <a class="cta" href="https://www.instagram.com/niche_milano/" target="_blank" rel="noopener">Instagram <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a>
+  </div>
+  <div class="quadri">
+    <a class="rivela" href="https://www.instagram.com/niche_milano/" target="_blank" rel="noopener" aria-label="Instagram @niche_milano"><img src="img/n_q1.webp" alt="Il camerino e i capi appesi" loading="lazy"></a>
+    <a class="rivela" href="https://www.instagram.com/niche_milano/" target="_blank" rel="noopener" aria-label="Instagram @niche_milano"><img src="img/n_q2.webp" alt="Dettaglio di un cappotto in velluto bordeaux" loading="lazy"></a>
+    <a class="rivela" href="https://www.instagram.com/niche_milano/" target="_blank" rel="noopener" aria-label="Instagram @niche_milano"><img src="img/n_q3.webp" alt="La vetrina di Niche in via Melchiorre Gioia" loading="lazy"></a>
+  </div>
+</section>
+</div>
+
+<footer class="dove" id="dove">
+    <div class="col">
+      <a class="lab apri-mappe" href="https://www.google.com/maps/dir/?api=1&destination=Via+Melchiorre+Gioia+131+20125+Milano" target="_blank" rel="noopener">Dove siamo</a>
+      <div class="testa-dove"><p class="via-grande">Via Melchiorre<br><em>Gioia</em> 131</p></div>
+      <div class="info">
+        <div>
+          <span class="lab">Indirizzo</span>
+          <p>20125 Milano, a due passi dal Naviglio Martesana.</p>
+          <a class="link apri-mappe" href="https://www.google.com/maps/dir/?api=1&destination=Via+Melchiorre+Gioia+131+20125+Milano" target="_blank" rel="noopener">Indicazioni<svg class="fr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div>
+          <span class="lab">Orari</span>
+          <dl>
+            <dt>Mar – Ven</dt><dd>9:30–13 · 16–19:30</dd>
+            <dt>Sabato</dt><dd>10–13 · 16–19:30</dd>
+            <dt>Dom – Lun</dt><dd>Chiuso</dd>
+          </dl>
+        </div>
+        <div>
+          <span class="lab">Contatti</span>
+          <p class="num">Chiamami: <a class="tel" href="tel:+393758214679" aria-label="Chiama il 375 821 4679">375 821 4679</a></p>
+          <a class="link" href="https://wa.me/393758214679" target="_blank" rel="noopener">Scrivici<svg class="fr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="link" href="https://www.instagram.com/niche_milano/" target="_blank" rel="noopener">@niche_milano<svg class="fr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.2 2H8v4.8" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="piede lab"><span>Niche Milano</span></div>
+    </div>
+  </footer>
+<a class="fisso apri-mappe" href="https://www.google.com/maps/dir/?api=1&destination=Via+Melchiorre+Gioia+131+20125+Milano" target="_blank" rel="noopener">Vieni a trovarci!</a>
+<div class="scelta" id="scelta" hidden>
+  <div class="box" role="dialog" aria-modal="true" aria-labelledby="scelta-t">
+    <p id="scelta-t">Via Melchiorre Gioia 131, Milano</p>
+    <a href="https://maps.apple.com/?daddr=Via+Melchiorre+Gioia+131,+20125+Milano" target="_blank" rel="noopener">Apri in Mappe</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Via+Melchiorre+Gioia+131+20125+Milano" target="_blank" rel="noopener">Apri in Google Maps</a>
+    <button type="button" class="chiudi">Chiudi</button>
+  </div>
+</div>
+<script>
+var sopra = document.querySelector('.sopra'), dove = document.getElementById('dove'), fisso = document.querySelector('.fisso');
+// piè di pagina fermo sotto: se è più alto dello schermo si scopre dall'alto e poi scorre fino in fondo
+function misura(){ dove.style.bottom = Math.min(0, window.innerHeight - dove.offsetHeight) + 'px'; giro(); }
+// il bottone fisso sparisce quando il piè di pagina si vede
+function giro(){ fisso.classList.toggle('via-da-qui', window.innerHeight - sopra.getBoundingClientRect().bottom > 90); }
+window.addEventListener('scroll', giro, {passive:true}); window.addEventListener('resize', misura); window.addEventListener('load', misura); document.fonts && document.fonts.ready.then(misura); misura();
+// le immagini compaiono quando entrano nello schermo (le tre quadrate una dopo l'altra)
+var oss = new IntersectionObserver(function(v){ v.forEach(function(x){ if (x.isIntersecting){ x.target.classList.add('vista'); oss.unobserve(x.target); var t=x.target; setTimeout(function(){ t.style.transitionDelay=''; var m=t.querySelector('img'); if(m) m.style.transitionDelay=''; }, 2200); } }); }, {rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.quadri .rivela').forEach(function(a,i){ a.style.transitionDelay = (i*.14)+'s'; a.querySelector('img').style.transitionDelay = (i*.14)+'s'; });
+document.querySelectorAll('.rivela').forEach(function(r){ oss.observe(r); });
+// manifesto: quando il biglietto entra nello schermo le parole si compongono da sole, una dopo l'altra (non legato allo scorrimento)
+var parole = document.querySelectorAll('.mf-testo .w');
+// l'altezza del biglietto si blocca prima che le parole compaiano (si ricalcola solo se cambia la finestra)
+var bigl = document.querySelector('.biglietto'), largh = innerWidth;
+function blocca(){ bigl.style.height = ''; bigl.style.height = bigl.offsetHeight + 'px'; }
+window.addEventListener('resize', function(){ if (innerWidth !== largh){ largh = innerWidth; blocca(); } });
+var ossMf = new IntersectionObserver(function(v){ if (!v[0].isIntersecting) return; ossMf.disconnect(); blocca();
+  parole.forEach(function(w, i){ w.style.transitionDelay = (i * .04) + 's'; w.classList.add('su'); });
+}, {threshold:.3});
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(function(){ ossMf.observe(bigl); });
+// i bottoni delle mappe chiedono se aprire Mappe o Google Maps
+var s = document.getElementById('scelta');
+function chiudi(){ s.hidden = true; }
+document.querySelectorAll('.apri-mappe').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); s.hidden = false; s.querySelector('a').focus(); }); });
+s.addEventListener('click', function(e){ if (e.target === s || e.target.classList.contains('chiudi') || e.target.tagName === 'A') chiudi(); });
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape') chiudi(); });
+</script>
+</body>
+</html>
